@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Адаптивна сторінка FLOAT</title>
+    <title>Мій особистий влог — FLOAT</title>
 
     <style>
         * {
@@ -13,13 +13,43 @@
 
         body {
             margin: 0;
-            padding: 10px;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f1f5f9;
+        }
+
+        header {
+            background-color: #253b59;
+            color: white;
+            padding: 20px 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 27px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-size: 17px;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
         }
 
         .wrapper {
             width: 100%;
             min-height: 100vh;
             overflow: hidden;
+            padding: 10px;
         }
 
         .block {
@@ -73,7 +103,6 @@
             clear: both;
         }
 
-        /* Екрани менше 500px */
         @media (max-width: 499px) {
             .block {
                 width: 100%;
@@ -82,7 +111,6 @@
             }
         }
 
-        /* Екрани від 500px */
         @media (min-width: 500px) {
             .blue {
                 width: 75%;
@@ -93,7 +121,6 @@
             }
         }
 
-        /* Екрани від 750px */
         @media (min-width: 750px) {
             .blue {
                 width: 80%;
@@ -104,7 +131,6 @@
             }
         }
 
-        /* Екрани від 950px */
         @media (min-width: 950px) {
             .blue {
                 width: 80%;
@@ -115,7 +141,6 @@
             }
         }
 
-        /* Екрани від 1200px */
         @media (min-width: 1200px) {
             .wrapper {
                 max-width: 1600px;
@@ -134,6 +159,15 @@
 </head>
 
 <body>
+
+    <header>
+        <h1>Мій особистий влог</h1>
+
+        <nav>
+            <a href="#">Вхід</a>
+            <a href="register.html">Реєстрація</a>
+        </nav>
+    </header>
 
     <div class="wrapper">
 

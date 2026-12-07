@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Адаптивна сторінка GRID LAYOUT</title>
+    <title>Мій особистий влог — GRID</title>
 
     <style>
         * {
@@ -13,12 +13,41 @@
 
         body {
             margin: 0;
-            padding: 10px;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f1f5f9;
+        }
+
+        header {
+            background-color: #253b59;
+            color: white;
+            padding: 20px 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 27px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-size: 17px;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
         }
 
         .wrapper {
             width: 100%;
-            min-height: calc(100vh - 20px);
+            min-height: calc(100vh - 80px);
             display: grid;
             grid-template-columns: 4fr 1fr;
             grid-template-rows: 150px minmax(100px, 1fr)
@@ -29,6 +58,7 @@
                 "bottom gray"
                 "orange orange";
             gap: 3px;
+            padding: 10px;
         }
 
         .block {
@@ -80,7 +110,6 @@
             grid-area: orange;
         }
 
-        /* Екрани менше 500px */
         @media (max-width: 499px) {
             .wrapper {
                 grid-template-columns: 1fr;
@@ -103,21 +132,18 @@
             }
         }
 
-        /* Екрани від 500px */
         @media (min-width: 500px) {
             .wrapper {
                 grid-template-columns: 3fr 1fr;
             }
         }
 
-        /* Екрани від 750px */
         @media (min-width: 750px) {
             .wrapper {
                 grid-template-columns: 4fr 1fr;
             }
         }
 
-        /* Екрани від 950px */
         @media (min-width: 950px) {
             .wrapper {
                 grid-template-rows: 150px minmax(120px, 1fr)
@@ -125,7 +151,6 @@
             }
         }
 
-        /* Екрани від 1200px */
         @media (min-width: 1200px) {
             .wrapper {
                 max-width: 1600px;
@@ -136,6 +161,15 @@
 </head>
 
 <body>
+
+    <header>
+        <h1>Мій особистий влог</h1>
+
+        <nav>
+            <a href="#">Вхід</a>
+            <a href="register.html">Реєстрація</a>
+        </nav>
+    </header>
 
     <div class="wrapper">
 
