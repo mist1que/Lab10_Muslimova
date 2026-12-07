@@ -1,0 +1,224 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Адаптивна сторінка FLEXBOX</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            padding: 10px;
+        }
+
+        .wrapper {
+            width: 100%;
+            min-height: calc(100vh - 20px);
+            display: flex;
+            flex-direction: column;
+            gap: 3px;
+        }
+
+        .main {
+            display: flex;
+            flex: 1;
+            min-height: 400px;
+            gap: 3px;
+        }
+
+        .left {
+            width: 80%;
+            display: flex;
+            flex-direction: column;
+            gap: 3px;
+        }
+
+        .blue {
+            background-color: #5998D0;
+            border: 1px solid white;
+            height: 150px;
+        }
+
+        .bottom {
+            display: flex;
+            flex: 1;
+            gap: 3px;
+        }
+
+        .left-bottom {
+            width: 66.67%;
+            display: flex;
+            flex-direction: column;
+            gap: 3px;
+        }
+
+        .middle {
+            display: flex;
+            flex: 1;
+            gap: 3px;
+        }
+
+        .turquoise {
+            background-color: #59C8C8;
+            border: 1px solid white;
+            flex: 1;
+        }
+
+        .red {
+            background-color: #E36B70;
+            border: 1px solid white;
+            flex: 1;
+        }
+
+        .green {
+            background-color: #30A477;
+            border: 1px solid white;
+            flex: 1;
+        }
+
+        .yellow {
+            background-color: #FFBF00;
+            border: 1px solid white;
+            width: 33.33%;
+        }
+
+        .gray {
+            background-color: #718187;
+            border: 1px solid white;
+            width: 20%;
+        }
+
+        .orange {
+            background-color: #C6530D;
+            border: 1px solid white;
+            height: 103px;
+        }
+
+        /* Екрани менше 500px */
+        @media (max-width: 499px) {
+            .main {
+                flex-direction: column;
+            }
+
+            .left {
+                width: 100%;
+            }
+
+            .gray {
+                width: 100%;
+                min-height: 100px;
+            }
+
+            .bottom {
+                flex-direction: column;
+            }
+
+            .left-bottom {
+                width: 100%;
+            }
+
+            .yellow {
+                width: 100%;
+                min-height: 100px;
+            }
+
+            .blue {
+                height: 100px;
+            }
+
+            .middle {
+                min-height: 100px;
+            }
+
+            .green {
+                min-height: 100px;
+            }
+
+            .orange {
+                height: 100px;
+            }
+        }
+
+        /* Екрани від 500px */
+        @media (min-width: 500px) {
+            .left {
+                width: 75%;
+            }
+
+            .gray {
+                width: 25%;
+            }
+        }
+
+        /* Екрани від 750px */
+        @media (min-width: 750px) {
+            .left {
+                width: 80%;
+            }
+
+            .gray {
+                width: 20%;
+            }
+        }
+
+        /* Екрани від 950px */
+        @media (min-width: 950px) {
+            .wrapper {
+                min-height: calc(100vh - 20px);
+            }
+        }
+
+        /* Екрани від 1200px */
+        @media (min-width: 1200px) {
+            .wrapper {
+                max-width: 1600px;
+                margin: auto;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="wrapper">
+
+        <div class="main">
+
+            <div class="left">
+
+                <div class="blue"></div>
+
+                <div class="bottom">
+
+                    <div class="left-bottom">
+
+                        <div class="middle">
+                            <div class="turquoise"></div>
+                            <div class="red"></div>
+                        </div>
+
+                        <div class="green"></div>
+
+                    </div>
+
+                    <div class="yellow"></div>
+
+                </div>
+
+            </div>
+
+            <div class="gray"></div>
+
+        </div>
+
+        <div class="orange"></div>
+
+    </div>
+
+</body>
+</html>

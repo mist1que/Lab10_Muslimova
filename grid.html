@@ -1,0 +1,161 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Адаптивна сторінка GRID LAYOUT</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            padding: 10px;
+        }
+
+        .wrapper {
+            width: 100%;
+            min-height: calc(100vh - 20px);
+            display: grid;
+            grid-template-columns: 4fr 1fr;
+            grid-template-rows: 150px minmax(100px, 1fr)
+                                minmax(100px, 1fr) 103px;
+            grid-template-areas:
+                "blue gray"
+                "middle gray"
+                "bottom gray"
+                "orange orange";
+            gap: 3px;
+        }
+
+        .block {
+            border: 1px solid white;
+        }
+
+        .blue {
+            background-color: #5998D0;
+            grid-area: blue;
+        }
+
+        .gray {
+            background-color: #718187;
+            grid-area: gray;
+        }
+
+        .middle {
+            grid-area: middle;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3px;
+        }
+
+        .turquoise {
+            background-color: #59C8C8;
+        }
+
+        .red {
+            background-color: #E36B70;
+        }
+
+        .bottom {
+            grid-area: bottom;
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 3px;
+        }
+
+        .green {
+            background-color: #30A477;
+        }
+
+        .yellow {
+            background-color: #FFBF00;
+        }
+
+        .orange {
+            background-color: #C6530D;
+            grid-area: orange;
+        }
+
+        /* Екрани менше 500px */
+        @media (max-width: 499px) {
+            .wrapper {
+                grid-template-columns: 1fr;
+                grid-template-rows: 100px 100px 100px
+                                    100px 100px;
+                grid-template-areas:
+                    "blue"
+                    "middle"
+                    "bottom"
+                    "gray"
+                    "orange";
+            }
+
+            .middle {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .bottom {
+                grid-template-columns: 2fr 1fr;
+            }
+        }
+
+        /* Екрани від 500px */
+        @media (min-width: 500px) {
+            .wrapper {
+                grid-template-columns: 3fr 1fr;
+            }
+        }
+
+        /* Екрани від 750px */
+        @media (min-width: 750px) {
+            .wrapper {
+                grid-template-columns: 4fr 1fr;
+            }
+        }
+
+        /* Екрани від 950px */
+        @media (min-width: 950px) {
+            .wrapper {
+                grid-template-rows: 150px minmax(120px, 1fr)
+                                    minmax(120px, 1fr) 103px;
+            }
+        }
+
+        /* Екрани від 1200px */
+        @media (min-width: 1200px) {
+            .wrapper {
+                max-width: 1600px;
+                margin: auto;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="wrapper">
+
+        <div class="block blue"></div>
+
+        <div class="block gray"></div>
+
+        <div class="middle">
+            <div class="block turquoise"></div>
+            <div class="block red"></div>
+        </div>
+
+        <div class="bottom">
+            <div class="block green"></div>
+            <div class="block yellow"></div>
+        </div>
+
+        <div class="block orange"></div>
+
+    </div>
+
+</body>
+</html>
